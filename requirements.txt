@@ -1,0 +1,11 @@
+flask
+joblib
+scikit-learn
+
+
+
+
+cd backendpath
+python -m venv venv
+venv\Scripts\activate
+python app.py
